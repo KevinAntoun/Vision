@@ -1,0 +1,3 @@
+python vision.py --safe 1 --mirror 1 --res 640x480 --show 1
+
+python vision.py --mirror 1 --res 640x480 --show 1
